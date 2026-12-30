@@ -1,0 +1,1 @@
+# GitHub-hosted-vs-self-hosted-qaror-hujjatini-yozing
